@@ -1,29 +1,29 @@
 # Variables to end with
-Most importantly your Launtel Username and Password.
-$username = "youremail@example.com"
+Most importantly your Launtel Username and Password.<br>
+$username = "youremail@example.com"<br>
 $password = "yourtotallysecurepassword" #Note: this is currently stored in plain text, there is a plan to change this. 
 
-$service_id = "12345"
-$avc_id = "AVC123456789012"
-$location_id = "LOC123456789012"
-$psid = "824" 
+$service_id = "12345"<br>
+$avc_id = "AVC123456789012"<br>
+$location_id = "LOC123456789012"<br>
+$psid = "824" <br>
 
 ## Service ID
-This should be a 5 digit number.
+This should be a 5 digit number.<br>
 $service_id = "12345"
 
 ## AVC ID
 AVC or Active Virtual Circuit. Info from Launtel: The AVC is an individual connection ID that stands for active virtual circuit. You are sort of correct in saying it "links" to your NBN gear, it is used in concert with the LOCID (Location ID) to provide a service with a unique ID on a port at a location. 
-This should be a 12 digit number with AVC in front of it.
+This should be a 12 digit number with AVC in front of it.<br>
 $avc_id = "AVC123456789012"
 
 ## Location ID
-Your location ID is linked to your physical property. 
+Your location ID is linked to your physical property. <br>
 
-This should be a 12 digit number with LOC in front of it. 
-$location_id = "LOC123456789012"
+This should be a 12 digit number with LOC in front of it. <br>
+$location_id = "LOC123456789012"<br>
 ## PSID
-This is the variable that actually changes your NBN speed, in this example we are using "824" which is HFC NBN50.
+This is the variable that actually changes your NBN speed, in this example we are using "824" which is HFC NBN50.<br>
 $psid = "824"
 
 ### PSID's or what we have so far
