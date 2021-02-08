@@ -12,6 +12,6 @@ $avc_id = "AVC123456789012"<br>
 $location_id = "LOC123456789012"<br>
 
 ## psid
-The psid needs to change based on the day. In the default version of the script these days are Friday (5) and Sunday (7).<br>
+The psid needs to change based on the day. In the default version of the script these days are Friday and Sunday.<br>
 
 You will want to change the PSID on Friday to be the faster preset for weekend use, and the Sunday PSID will need to be set to the lower speed for weekday use.
