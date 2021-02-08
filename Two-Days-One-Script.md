@@ -15,3 +15,9 @@ You will need to change out the following variables, [more information here](htt
 The psid needs to change based on the day. In the default version of the script these days are Friday and Sunday.<br>
 
 You will want to change the PSID on Friday to be the faster preset for weekend use, and the Sunday PSID will need to be set to the lower speed for weekday use.
+
+In this example we will use HFC 250/25 for Friday and HFC 50/20 for Sunday.<br>
+`#Friday PSID $psid = "831"`
+`#Sunday PSID $psid = "824"`
+
+# Final example script
