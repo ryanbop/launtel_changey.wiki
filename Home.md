@@ -1,6 +1,6 @@
 Welcome to the launtel_changey wiki!
 
-How to get started. 
+# How to get started. 
 1. [Getting your information ready](https://github.com/ryanbop/launtel_changey/wiki/Get-your-information). This is a short procedure that you should only need to complete once
 2. Preparing the script. This can be done in one of two ways listed below:<br>
 2a. Setup one script for both days with a few `if `statements and `get-date`<br>
