@@ -4,12 +4,12 @@ In this brief article you will be shown how to setup the script. This will requi
 # What needs to be changed
 ## Variables
 You will need to change out the following variables, [more information here](https://github.com/ryanbop/launtel_changey/wiki/Get-your-information). These variables will be at the top of the script (lines 2-9), the PSID will be in the next section.<br>
-`$username = "youremail@example.com"<br>`
-`$password = "yourtotallysecurepassword"<br>`
+`$username = "youremail@example.com"`<br>
+`$password = "yourtotallysecurepassword"`<br>
 
-`$service_id = "12345"<br>`
-`$avc_id = "AVC123456789012"<br>`
-`$location_id = "LOC123456789012"<br>`
+`$service_id = "12345"`<br>
+`$avc_id = "AVC123456789012"`<br>
+`$location_id = "LOC123456789012"`<br>
 
 ## psid
 The psid needs to change based on the day. In the default version of the script these days are Friday and Sunday.<br>
