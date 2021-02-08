@@ -17,11 +17,13 @@ The psid needs to change based on the day. In the default version of the script 
 You will want to change the PSID on Friday to be the faster preset for weekend use, and the Sunday PSID will need to be set to the lower speed for weekday use.
 
 In this example we will use HFC 250/25 for Friday and HFC 50/20 for Sunday.<br>
-`#Friday PSID $psid = "831"`
+`#Friday PSID $psid = "831"`<br>
 `#Sunday PSID $psid = "824"`
 
 # Final example script
-`#Script made by ryanbop
+<Script Start>
+
+Script made by ryanbop
 
 $service_id = "12345"
 $avc_id = "AVC123456789012"
@@ -52,4 +54,6 @@ elseif (((Get-Date).DayOfWeek) -eq 'Sunday') {
     $change_params = @{psid="$($psid)";locid="$($location_id)";avcid="$($avc_id)";unpause=0;'btn-confirm-back-new-service'="confirm"}
     Invoke-WebRequest -Uri "https://residential.launtel.net.au/confirm_service?psid=$($psid)&unpause=0&service_id=$($service_id)&upgrade_options=&avcid=$($avc_id)&locid=$($location_id)" -WebSession $launtel -Method POST -Body $change_params
     Write-Host "WebRequest Sent, check "
-}`
+}
+
+<Script End>
