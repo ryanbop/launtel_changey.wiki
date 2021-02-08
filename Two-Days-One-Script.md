@@ -21,3 +21,35 @@ In this example we will use HFC 250/25 for Friday and HFC 50/20 for Sunday.<br>
 `#Sunday PSID $psid = "824"`
 
 # Final example script
+`#Script made by ryanbop
+
+$service_id = "12345"
+$avc_id = "AVC123456789012"
+$location_id = "LOC123456789012"
+
+#Launtel Creds
+$username = "youremail@example.com"
+$password = "yourtotallysecurepassword" #something something insert ConvertTo-SecureString
+
+#Changes Speed if Friday
+if(((Get-Date).DayOfWeek) -eq 'Friday') {
+    $psid = "831" <#Change Me#>
+
+    $params = @{id="login-form";username=$username;password=$password}
+    Invoke-WebRequest -Uri "https://residential.launtel.net.au/login" -Method Post -Body $params -WebSession $launtel
+    Write-Host "Connected"
+    $change_params = @{psid="$($psid)";locid="$($location_id)";avcid="$($avc_id)";unpause=0;'btn-confirm-back-new-service'="confirm"}
+    Invoke-WebRequest -Uri "https://residential.launtel.net.au/confirm_service?psid=$($psid)&unpause=0&service_id=$($service_id)&upgrade_options=&avcid=$($avc_id)&locid=$($location_id)" -WebSession $launtel -Method POST -Body $change_params
+    Write-Host "WebRequest Sent, check "
+}
+#Changes Speed if Monday
+elseif (((Get-Date).DayOfWeek) -eq 'Sunday') {
+    $psid = "824" <#Change Me#>
+
+    $params = @{id="login-form";username=$username;password=$password}
+    Invoke-WebRequest -Uri "https://residential.launtel.net.au/login" -Method Post -Body $params -WebSession $launtel
+    Write-Host "Connected"
+    $change_params = @{psid="$($psid)";locid="$($location_id)";avcid="$($avc_id)";unpause=0;'btn-confirm-back-new-service'="confirm"}
+    Invoke-WebRequest -Uri "https://residential.launtel.net.au/confirm_service?psid=$($psid)&unpause=0&service_id=$($service_id)&upgrade_options=&avcid=$($avc_id)&locid=$($location_id)" -WebSession $launtel -Method POST -Body $change_params
+    Write-Host "WebRequest Sent, check "
+}`
