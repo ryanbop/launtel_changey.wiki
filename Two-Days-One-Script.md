@@ -3,7 +3,7 @@ In this brief article you will be shown how to setup the script. This will requi
 [Download this script](https://github.com/ryanbop/launtel_changey/blob/main/Launtel_DateChanger_GIT.ps1), once download open it in your favorite text editor. 
 # What needs to be changed
 ## Variables
-You will need to change out the following variables, [more information here](https://github.com/ryanbop/launtel_changey/wiki/Get-your-information). These variables will be at the top of the script (lines 2-9), the PSID will be in the next section
+You will need to change out the following variables, [more information here](https://github.com/ryanbop/launtel_changey/wiki/Get-your-information). These variables will be at the top of the script (lines 2-9), the PSID will be in the next section<br>
 $username = "youremail@example.com"<br>
 $password = "yourtotallysecurepassword"<br>
 
