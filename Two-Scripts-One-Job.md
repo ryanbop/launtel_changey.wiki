@@ -41,5 +41,4 @@ Write-Host "Connected"<br>
 $change_params = @{id="";psid="$($psid)";locid="$($location_id)";avcid="$($avc_id)";unpause=0;'btn-confirm-back-new-service'="confirm"}<br>
 Invoke-WebRequest -Uri "https://residential.launtel.net.au/confirm_service?psid=$($psid)&unpause=0&service_id=$($service_id)&upgrade_options=&avcid=$($avc_id)&locid=$($location_id)" -WebSession $launtel -Method POST -Body $change_params<br>
 Write-Host "WebRequest Sent, check "<br>
-
-## Sunday Script
+## asdasdasd
