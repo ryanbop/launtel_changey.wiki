@@ -7,6 +7,7 @@ Welcome to the launtel_changey wiki!
 2b. [Setup two different scripts and keep it simple (much finer control)](https://github.com/ryanbop/launtel_changey/wiki/Two-Scripts-One-Job)
 3. Testing the script
 4. Creating the scheduled task, whether that be a cronjob, in windows task scheduler or another option of your choice<br>
+***
 Things to do:
 * Setup the Script
 * Setup a cronjob
