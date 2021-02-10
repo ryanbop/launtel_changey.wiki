@@ -42,24 +42,4 @@ $change_params = @{id="";psid="$($psid)";locid="$($location_id)";avcid="$($avc_i
 Invoke-WebRequest -Uri "https://residential.launtel.net.au/confirm_service?psid=$($psid)&unpause=0&service_id=$($service_id)&upgrade_options=&avcid=$($avc_id)&locid=$($location_id)" -WebSession $launtel -Method POST -Body $change_params<br>
 Write-Host "WebRequest Sent, check "<br>
 
-## Sunday Script<br>
-<Script Start>
-<br>
-Script made by ryanbop<br>
-<br>
-$service_id = "12345"<br>
-$avc_id = "AVC123456789012"<br>
-$location_id = "LOC123456789012"<br>
-<br>
-Launtel Creds<br>
-$username = "youremail@example.com"<br>
-$password = "yourtotallysecurepassword" #something something insert ConvertTo-SecureString<br>
-$psid = "822"<br>
-
-$params = @{id="login-form";username=$username;password=$password}<br>
-Invoke-WebRequest -Uri "https://residential.launtel.net.au/login" -Method Post -Body $params -SessionVariable $launtel<br>
-Write-Host "Connected"<br>
-$change_params = @{id="";psid="$($psid)";locid="$($location_id)";avcid="$($avc_id)";unpause=0;'btn-confirm-back-new-service'="confirm"}<br>
-Invoke-WebRequest -Uri "https://residential.launtel.net.au/confirm_service?psid=$($psid)&unpause=0&service_id=$($service_id)&upgrade_options=&avcid=$($avc_id)&locid=$($location_id)" -WebSession $launtel -Method POST -Body $change_params<br>
-Write-Host "WebRequest Sent, check "<br>
-<Script End>
+## Sunday Script
