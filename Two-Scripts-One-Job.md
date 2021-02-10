@@ -42,7 +42,6 @@ $change_params = @{id="";psid="$($psid)";locid="$($location_id)";avcid="$($avc_i
 Invoke-WebRequest -Uri "https://residential.launtel.net.au/confirm_service?psid=$($psid)&unpause=0&service_id=$($service_id)&upgrade_options=&avcid=$($avc_id)&locid=$($location_id)" -WebSession $launtel -Method POST -Body $change_params<br>
 Write-Host "WebRequest Sent, check "<br>
 
-
 ## Sunday Script
 <Script Start>
 <br>
