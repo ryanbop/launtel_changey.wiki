@@ -43,7 +43,6 @@ Invoke-WebRequest -Uri "https://residential.launtel.net.au/confirm_service?psid=
 Write-Host "WebRequest Sent, check "<br>
 
 
-
 ## Sunday Script
 <Script Start>
 <br>
